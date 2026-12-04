@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "坦佛斯特_202612050305": "202612050305"
+  },
   "last_fetch_time": "2026-12-05 02:02:16",
   "boss_schedule": [
     {
@@ -262,5 +264,5 @@
       "next_time": "2026-12-05 18:50:00"
     }
   ],
-  "last_hourly_summary": "2026-12-05 02"
+  "last_hourly_summary": "2026-12-05 03"
 }
