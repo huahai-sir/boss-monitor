@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "巨蚁女王_202612051300": "202612051300"
-  },
+  "alerted": {},
   "last_fetch_time": "2026-12-05 08:03:24",
   "boss_schedule": [
     {
@@ -264,5 +262,5 @@
       "next_time": "2026-12-05 18:50:00"
     }
   ],
-  "last_hourly_summary": "2026-12-05 12"
+  "last_hourly_summary": "2026-12-05 13"
 }
