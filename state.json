@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "克拉奇_202612060805": "202612060805"
+  },
   "last_fetch_time": "2026-12-06 02:05:27",
   "boss_schedule": [
     {
@@ -262,5 +264,5 @@
       "next_time": "2026-12-07 00:25:00"
     }
   ],
-  "last_hourly_summary": "2026-12-06 07"
+  "last_hourly_summary": "2026-12-06 08"
 }
