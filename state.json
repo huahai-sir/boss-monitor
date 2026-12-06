@@ -1,190 +1,48 @@
 {
-  "alerted": {
-    "克拉奇_202612060805": "202612060805"
-  },
-  "last_fetch_time": "2026-12-06 02:05:27",
+  "alerted": {},
+  "last_fetch_time": "2026-12-06 08:05:31",
   "boss_schedule": [
+    {
+      "name": "克拉奇",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 08:19:00"
+    },
     {
       "name": "希瑟雷蒙",
       "drop": "粉",
       "probability": 50,
       "is_invasion": false,
-      "next_time": "2026-12-06 02:12:00"
-    },
-    {
-      "name": "坦佛斯特",
-      "drop": "粉",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:08:00"
-    },
-    {
-      "name": "凯索思",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:09:00"
-    },
-    {
-      "name": "卡雷斯",
-      "drop": "粉",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:15:00"
-    },
-    {
-      "name": "采尔图巴",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:15:00"
-    },
-    {
-      "name": "魔图拉",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:18:00"
-    },
-    {
-      "name": "安库拉",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:18:00"
-    },
-    {
-      "name": "沙勒卡",
-      "drop": "紫",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:19:00"
-    },
-    {
-      "name": "塔拉金",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:20:00"
+      "next_time": "2026-12-06 08:19:00"
     },
     {
       "name": "潘纳洛德",
       "drop": "紫",
       "probability": 50,
       "is_invasion": false,
-      "next_time": "2026-12-06 03:22:00"
-    },
-    {
-      "name": "梅杜莎",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:23:00"
-    },
-    {
-      "name": "佩尔利斯",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:30:00"
-    },
-    {
-      "name": "卡坦",
-      "drop": "金",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:31:00"
-    },
-    {
-      "name": "贝希莫斯",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 03:37:00"
-    },
-    {
-      "name": "史坦",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 04:22:00"
-    },
-    {
-      "name": "赛鲁",
-      "drop": "粉",
-      "probability": 33,
-      "is_invasion": false,
-      "next_time": "2026-12-06 04:56:00"
-    },
-    {
-      "name": "布赖卡",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 05:00:00"
+      "next_time": "2026-12-06 08:23:00"
     },
     {
       "name": "巴实那",
       "drop": "紫",
       "probability": 50,
       "is_invasion": false,
-      "next_time": "2026-12-06 05:05:00"
-    },
-    {
-      "name": "雷比鲁",
-      "drop": "粉",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 05:11:00"
-    },
-    {
-      "name": "突变克鲁玛",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 05:33:00"
-    },
-    {
-      "name": "忘却之镜",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 06:05:00"
-    },
-    {
-      "name": "特论巴",
-      "drop": "紫",
-      "probability": 50,
-      "is_invasion": false,
-      "next_time": "2026-12-06 06:58:00"
-    },
-    {
-      "name": "核心基座",
-      "drop": "金",
-      "probability": 33,
-      "is_invasion": false,
-      "next_time": "2026-12-06 07:02:00"
-    },
-    {
-      "name": "巨蚁女王",
-      "drop": "粉",
-      "probability": 33,
-      "is_invasion": false,
-      "next_time": "2026-12-06 07:07:00"
-    },
-    {
-      "name": "克拉奇",
-      "drop": "粉",
-      "probability": 100,
-      "is_invasion": false,
-      "next_time": "2026-12-06 08:05:00"
+      "next_time": "2026-12-06 09:05:00"
     },
     {
       "name": "兰多勒",
       "drop": "粉",
       "probability": 100,
       "is_invasion": false,
-      "next_time": "2026-12-06 09:01:00"
+      "next_time": "2026-12-06 09:06:00"
+    },
+    {
+      "name": "坦佛斯特",
+      "drop": "粉",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 09:09:00"
     },
     {
       "name": "塔金",
@@ -194,11 +52,11 @@
       "next_time": "2026-12-06 09:11:00"
     },
     {
-      "name": "提米特利斯",
-      "drop": "粉",
-      "probability": 100,
+      "name": "采尔图巴",
+      "drop": "紫",
+      "probability": 50,
       "is_invasion": false,
-      "next_time": "2026-12-06 09:18:00"
+      "next_time": "2026-12-06 09:17:00"
     },
     {
       "name": "潘柴特",
@@ -208,9 +66,30 @@
       "next_time": "2026-12-06 09:19:00"
     },
     {
+      "name": "安库拉",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 09:19:00"
+    },
+    {
+      "name": "魔图拉",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 09:20:00"
+    },
+    {
       "name": "瓦柏",
       "drop": "粉",
       "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 09:22:00"
+    },
+    {
+      "name": "提米特利斯",
+      "drop": "粉",
+      "probability": 100,
       "is_invasion": false,
       "next_time": "2026-12-06 09:22:00"
     },
@@ -233,28 +112,147 @@
       "drop": "金",
       "probability": 100,
       "is_invasion": false,
-      "next_time": "2026-12-06 09:27:00"
+      "next_time": "2026-12-06 09:29:00"
+    },
+    {
+      "name": "佩尔利斯",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 09:33:00"
     },
     {
       "name": "提米妮尔",
       "drop": "粉",
       "probability": 100,
       "is_invasion": false,
-      "next_time": "2026-12-06 09:50:00"
+      "next_time": "2026-12-06 09:55:00"
+    },
+    {
+      "name": "布赖卡",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 11:01:00"
+    },
+    {
+      "name": "史坦",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 11:24:00"
+    },
+    {
+      "name": "雷比鲁",
+      "drop": "粉",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 12:16:00"
+    },
+    {
+      "name": "卡雷斯",
+      "drop": "粉",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 12:17:00"
+    },
+    {
+      "name": "贝希莫斯",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 12:40:00"
+    },
+    {
+      "name": "巨蚁女王",
+      "drop": "粉",
+      "probability": 33,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:07:00"
+    },
+    {
+      "name": "凯索思",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:10:00"
     },
     {
       "name": "黑色蕾尔莉",
       "drop": "金",
       "probability": 100,
       "is_invasion": false,
-      "next_time": "2026-12-06 13:17:00"
+      "next_time": "2026-12-06 13:21:00"
+    },
+    {
+      "name": "沙勒卡",
+      "drop": "紫",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:21:00"
+    },
+    {
+      "name": "塔拉金",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:22:00"
+    },
+    {
+      "name": "梅杜莎",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:25:00"
     },
     {
       "name": "寇伦",
       "drop": "粉",
       "probability": 100,
       "is_invasion": false,
-      "next_time": "2026-12-06 13:25:00"
+      "next_time": "2026-12-06 13:31:00"
+    },
+    {
+      "name": "卡坦",
+      "drop": "金",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:34:00"
+    },
+    {
+      "name": "突变克鲁玛",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:36:00"
+    },
+    {
+      "name": "特论巴",
+      "drop": "紫",
+      "probability": 50,
+      "is_invasion": false,
+      "next_time": "2026-12-06 13:58:00"
+    },
+    {
+      "name": "赛鲁",
+      "drop": "粉",
+      "probability": 33,
+      "is_invasion": false,
+      "next_time": "2026-12-06 17:00:00"
+    },
+    {
+      "name": "核心基座",
+      "drop": "金",
+      "probability": 33,
+      "is_invasion": false,
+      "next_time": "2026-12-06 17:10:00"
+    },
+    {
+      "name": "忘却之镜",
+      "drop": "粉",
+      "probability": 100,
+      "is_invasion": false,
+      "next_time": "2026-12-06 18:20:00"
     },
     {
       "name": "奥尔芬",
