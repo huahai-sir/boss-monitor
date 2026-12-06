@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "event_异教徒地下墓穴（战盟战）_202612062105": "202612062105"
+  },
   "last_fetch_time": "2026-12-06 20:07:13",
   "boss_schedule": [
     {
@@ -262,5 +264,5 @@
       "next_time": "2026-12-07 05:26:00"
     }
   ],
-  "last_hourly_summary": "2026-12-06 20"
+  "last_hourly_summary": "2026-12-06 21"
 }
