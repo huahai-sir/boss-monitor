@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "event_世界Boss_202612081200": "202612081200"
-  },
+  "alerted": {},
   "last_fetch_time": "2026-12-08 08:10:24",
   "boss_schedule": [
     {
@@ -264,5 +262,5 @@
       "next_time": "2026-12-09 01:35:00"
     }
   ],
-  "last_hourly_summary": "2026-12-08 11"
+  "last_hourly_summary": "2026-12-08 12"
 }
