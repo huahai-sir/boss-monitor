@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "希瑟雷蒙_202612130805": "202612130805"
+  },
   "last_fetch_time": "2026-12-13 02:18:15",
   "boss_schedule": [
     {
@@ -262,5 +264,5 @@
       "next_time": "2026-12-13 22:12:00"
     }
   ],
-  "last_hourly_summary": "2026-12-13 07"
+  "last_hourly_summary": "2026-12-13 08"
 }
