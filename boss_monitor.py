@@ -15,7 +15,8 @@ from datetime import datetime, timedelta
 BOSS_API_URL = "https://onizuka.cn/api/guild-boss-manual/public/JHGDJ2"
 CHAT_ID = os.environ.get("WECHAT_CHAT_ID", "wrQa_gFQAAoiH2AthDJoiIAQVAfD7ohw")
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
-ALERT_MINUTES = 5
+ALERT_LEAD_MIN = 1          # 目标：BOSS刷新前 1 分钟推送
+ALERT_WINDOW_MIN = 1.5      # 提前量容忍上限（避免整分钟触发误差导致漏推）
 REFRESH_INTERVAL_HOURS = 6
 
 # 掉落颜色映射
@@ -187,7 +188,7 @@ def main():
         event_time = now.replace(hour=event["hour"], minute=event["minute"], second=0, microsecond=0)
         diff_min = (event_time - now).total_seconds() / 60
         event_key = f"event_{event['name']}_{event_time.strftime('%Y%m%d%H%M')}"
-        if 4 <= diff_min <= 5 and event_key not in alerted:
+        if 0 < diff_min <= ALERT_WINDOW_MIN and event_key not in alerted:
             event_alerts.append((event["name"], event_time, event_key))
 
     if event_alerts:
@@ -288,13 +289,13 @@ def main():
 
     print(f"分组数: {len(groups)}")
 
-    # 先找出所有距离刷新在4-5分钟之间、且未提醒过的BOSS
+    # 先找出所有距离刷新在 1 分钟左右、且未提醒过的BOSS
     to_alert_bosses = []
     for group in groups:
         for item in group:
             boss_key = f"{item['name']}_{item['next_time'].strftime('%Y%m%d%H%M')}"
             diff_min = (item['next_time'] - now).total_seconds() / 60
-            if 4 <= diff_min <= 5 and boss_key not in alerted:
+            if 0 < diff_min <= ALERT_WINDOW_MIN and boss_key not in alerted:
                 to_alert_bosses.append(item)
 
     print(f"需要提醒的BOSS: {len(to_alert_bosses)} 个")
