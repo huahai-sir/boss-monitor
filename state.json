@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "卡坦_202612151600": "202612151600"
-  },
+  "alerted": {},
   "last_fetch_time": "2026-12-15 14:24:24",
   "boss_schedule": [
     {
@@ -264,5 +262,5 @@
       "next_time": "2026-12-16 02:11:00"
     }
   ],
-  "last_hourly_summary": "2026-12-15 15"
+  "last_hourly_summary": "2026-12-15 16"
 }
