@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "潘纳洛德_202612170700": "202612170700"
-  },
+  "alerted": {},
   "last_fetch_time": "2026-12-17 02:26:23",
   "boss_schedule": [
     {
@@ -243,5 +241,5 @@
       "next_time": "2026-12-17 14:10:00"
     }
   ],
-  "last_hourly_summary": "2026-12-17 06"
+  "last_hourly_summary": "2026-12-17 07"
 }
