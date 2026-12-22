@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "黑色蕾尔莉_202612230302": "202612230302"
+  },
   "last_fetch_time": "2026-12-23 02:41:18",
   "boss_schedule": [
     {
@@ -262,5 +264,5 @@
       "next_time": "2026-12-23 12:02:00"
     }
   ],
-  "last_hourly_summary": "2026-12-23 02"
+  "last_hourly_summary": "2026-12-23 03"
 }
