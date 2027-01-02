@@ -1,5 +1,7 @@
 {
-  "alerted": {},
+  "alerted": {
+    "卡坦_202701020801": "202701020801"
+  },
   "last_fetch_time": "2027-01-02 03:06:13",
   "boss_schedule": [
     {
@@ -255,5 +257,5 @@
       "next_time": "2027-01-02 19:26:00"
     }
   ],
-  "last_hourly_summary": "2027-01-02 07"
+  "last_hourly_summary": "2027-01-02 08"
 }
