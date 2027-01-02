@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "忘却之镜_202701021900": "202701021900"
-  },
+  "alerted": {},
   "last_fetch_time": "2027-01-02 15:07:11",
   "boss_schedule": [
     {
@@ -257,5 +255,5 @@
       "next_time": "2027-01-03 02:04:00"
     }
   ],
-  "last_hourly_summary": "2027-01-02 18"
+  "last_hourly_summary": "2027-01-02 19"
 }
